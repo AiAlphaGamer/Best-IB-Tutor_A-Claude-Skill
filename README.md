@@ -49,15 +49,6 @@ Version History
 v3.1 (April 10, 2026): Added evidence-based study techniques integrated throughout Socratic workflow
 v3.0 (April 9, 2026): Initial release with MYP5 curriculum focus, removed DP references
 
-Project Structure
-best-ib-tutor/
-├── best-ib-tutor-v3.1.md       # Main skill file
-├── README.md                    # This file
-├── LICENSE                      # MIT License
-└── docs/                        # Documentation
-    ├── STUDY_GUIDE.md          # Complete study guide for students
-    ├── RESEARCH.md             # Evidence-based research summary
-    └── PAST_PAPERS.md          # Past paper strategy guide
 Feedback & Contributions
 Found an issue? Have feedback? Create an issue or submit a pull request!
 For detailed feedback tracking and version history, see the Notion Version Database.
